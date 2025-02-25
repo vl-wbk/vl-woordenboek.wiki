@@ -1,1 +1,1 @@
-Ik ben een footer
+**Copyright:** 2025 Vlaams woordenboek
